@@ -137,7 +137,7 @@ samples/
 │  ├─ sample-google-ads-report.html     Google 샘플 결과 (영어)
 │  └─ sample-naver-searchad-report.html 네이버 샘플 결과 (한국어)
 ├─ tests/run_tests.py         테스트 42개, 표준 라이브러리만 사용
-├─ README.md · README.ko.md · LICENSE · CHANGELOG.md
+├─ README.md · README.ko.md · LICENSE · NOTICE.md · CHANGELOG.md
 ```
 
 ---
@@ -154,7 +154,7 @@ python3 tests/run_tests.py        # 테스트 42개: 파싱, 매핑, 인코딩, 
 
 ## 9. 라이선스
 
-MIT — `LICENSE` 참고. 개인·상업·고객 작업에 무제한 무료이며 자유롭게 수정할 수 있습니다. 생성된 리포트는 사용자의 것입니다.
+MIT — `LICENSE` 참고. 개인·상업·고객 작업에 무제한 무료이며 자유롭게 수정할 수 있습니다. 생성된 리포트는 사용자의 것입니다. 무료 에디션 안내(이름 사용·샘플 데이터·오프라인 동작)는 `NOTICE.md`에 있습니다.
 
 리포트 하단에는 ReportFit Lite 표기와 ReportFit Pro 링크가 한 줄 들어갑니다. 기술적 제한이 아니라 일반 HTML 링크이니, 공개적으로 공유할 때는 남겨 두시면 감사하겠습니다.
 

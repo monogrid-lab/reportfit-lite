@@ -143,7 +143,7 @@ demo/
 ├─ sample-google-ads-report.html     generated from the Google sample (English)
 └─ sample-naver-searchad-report.html generated from the Naver sample (한국어)
 tests/run_tests.py         42 tests, standard library only
-README.md · README.ko.md · LICENSE · CHANGELOG.md
+README.md · README.ko.md · LICENSE · NOTICE.md · CHANGELOG.md
 ```
 
 ---
@@ -160,7 +160,7 @@ The suite uses only the standard library and makes no network request. It re-sum
 
 ## 9. Licence
 
-MIT — see `LICENSE`. Free for personal, commercial and unlimited client work; modify it freely. Generated reports are yours.
+MIT — see `LICENSE`. Free for personal, commercial and unlimited client work; modify it freely. Generated reports are yours. Free-edition notes (name use, sample data, offline behaviour) are in `NOTICE.md`.
 
 The report footer carries a short attribution line and a link to ReportFit Pro. It is an ordinary HTML link, not a technical restriction — please leave it in when you share reports publicly.
 
